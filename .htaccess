@@ -1,0 +1,17 @@
+# MicroFinance Archive — Apache
+Options -Indexes
+DirectoryIndex index.php
+
+<FilesMatch "\.(sql|md|log|ini)$">
+  Require all denied
+</FilesMatch>
+
+# Taille des envois (2 PDF de 5 Mo + import)
+<IfModule mod_php.c>
+  php_value upload_max_filesize 12M
+  php_value post_max_size 64M
+  php_value max_execution_time 300
+  php_value memory_limit 256M
+</IfModule>
+
+AddType application/javascript .mjs

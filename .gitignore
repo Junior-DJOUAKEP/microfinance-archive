@@ -1,0 +1,27 @@
+# Real configuration (database credentials) — never commit
+includes/config.php
+
+# Runtime data: client documents, avatars, backups, cache
+storage/documents/*
+storage/avatars/*
+storage/backups/*
+storage/tmp/*
+!storage/**/.gitkeep
+!storage/.htaccess
+
+# Database dumps and exports
+*.sql.gz
+*_backup_*.sql
+*.zip
+*.csv
+*.xlsx
+
+# Logs
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
