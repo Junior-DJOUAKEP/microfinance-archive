@@ -7,7 +7,7 @@
 
 define('APP_NAME', 'MicroFinance Archive');
 define('APP_VERSION', '2.5.0');
-define('APP_COPYRIGHT_OWNER', 'ING. DJOUAKEP Jr.');
+define('APP_COPYRIGHT_OWNER', 'Ing. DJOUAKEP DIEKEP Junior');
 define('APP_START_YEAR', 2026);
 
 // --- Base de données (MySQL / MariaDB) ---
